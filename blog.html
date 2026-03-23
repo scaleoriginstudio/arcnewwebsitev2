@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — ARC Foundation</title>
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="blog.css">
+</head>
+<body>
+
+<nav id="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><img src="img/logo.png" alt="ARC Foundation" class="nav-logo-img" /></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="impact.html">Impact</a></li>
+      <li><a href="blog.html" class="active">Blog</a></li>
+      <li><a href="join.html">Join Us</a></li>
+      <li class="mobile-actions">
+        <button class="btn-donate" data-donate>&#9829; Donate</button>
+        <a href="contact.html" class="nav-get-involved btn btn-outline">Get Involved</a>
+      </li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn-donate" data-donate>&#9829; Donate</button>
+      <a href="contact.html" class="nav-get-involved">Get Involved</a>
+    </div>
+    <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="blog-hero">
+  <div class="blog-hero-inner">
+    <span class="eyebrow" style="opacity:0;animation:fadeUp 0.6s 0.1s var(--ease) forwards">Insights &amp; Stories</span>
+    <h1 class="page-title" style="opacity:0;animation:fadeUp 0.8s 0.25s var(--ease) forwards">From the field,<br>for the <em>curious.</em></h1>
+    <p style="opacity:0;animation:fadeUp 0.8s 0.4s var(--ease) forwards;font-size:1.05rem;line-height:1.85;color:var(--grey-600);max-width:520px;margin-top:1rem;font-weight:300;">Thoughts on civic responsibility, youth leadership, environmental action, and the work of building a better India — written by our team.</p>
+  </div>
+</section>
+
+<!-- FEATURED — Shilp Marathon -->
+<section class="blog-featured-section">
+  <div class="blog-featured-inner">
+    <div class="blog-featured card" id="featured-card">
+      <div class="bf-image">
+        <img src="img/homepage.jpg" alt="Shilp Marathon 2024" style="width:100%;height:100%;object-fit:cover;display:block;" />
+      </div>
+      <div class="bf-body">
+        <span class="eyebrow">Featured</span>
+        <span class="tag">Environment</span>
+        <h2 class="bf-title">Shilp Marathon 2024: What happens when 40 students decide to change a city's relationship with plastic</h2>
+        <p class="bf-excerpt">We went in as the Recycling Partner. We came out with 12,000 bottles, 80 kg of plastic diverted from landfills, and 20,000 people pledging to do better. This is how it happened.</p>
+        <a href="shilp-marathon.html" class="btn btn-red">Read Article</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FILTER TABS -->
+<div class="blog-filters">
+  <div class="blog-filters-inner">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="Debate">Debate</button>
+    <button class="filter-btn" data-filter="Environment">Environment</button>
+    <button class="filter-btn" data-filter="Social Upliftment">Social Upliftment</button>
+    <button class="filter-btn" data-filter="Field Notes">Field Notes</button>
+  </div>
+</div>
+
+<!-- ARTICLES GRID -->
+<section class="blog-grid-section">
+  <div class="blog-grid-inner">
+    <h2 class="section-title reveal" style="margin-bottom:2.5rem">Latest <em>Articles</em></h2>
+    <div class="blog-grid" id="blog-grid">
+
+      <article class="blog-card card reveal" data-category="Environment">
+        <a href="plantation-aps.html" class="bc-img-link">
+          <div class="bc-img"><img src="img/homepage.jpg" alt="Sapling Plantation" style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+        </a>
+        <div class="bc-body">
+          <span class="tag">Environment</span>
+          <h3 class="bc-title"><a href="plantation-aps.html">1000 Saplings at Army Public School — The Each One Plant One Movement</a></h3>
+          <p class="bc-excerpt">In collaboration with Army Public School Ahmedabad, ARC Foundation planted 1,000 saplings with direct student participation, aligned with the Save Soil movement.</p>
+          <a href="plantation-aps.html" class="bc-read">Read &rarr;</a>
+        </div>
+      </article>
+
+      <article class="blog-card card reveal d1" data-category="Debate">
+        <a href="arc-leagues.html" class="bc-img-link">
+          <div class="bc-img"><img src="img/arcleagues.jpg" alt="ARC Leagues" style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+        </a>
+        <div class="bc-body">
+          <span class="tag">Debate</span>
+          <h3 class="bc-title"><a href="arc-leagues.html">ARC Leagues: Building the next generation of critical thinkers</a></h3>
+          <p class="bc-excerpt">Our structured competitive debate platform. Here's what the students said — and what it means for civic leadership.</p>
+          <a href="arc-leagues.html" class="bc-read">Read &rarr;</a>
+        </div>
+      </article>
+
+      <article class="blog-card card reveal d2" data-category="Debate">
+        <a href="speak-easy.html" class="bc-img-link">
+          <div class="bc-img"><img src="img/homepage.jpg" alt="Speak Easy" style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+        </a>
+        <div class="bc-body">
+          <span class="tag">Debate</span>
+          <h3 class="bc-title"><a href="speak-easy.html">Speak Easy: Creating a safe space for first-time speakers</a></h3>
+          <p class="bc-excerpt">Not every student arrives confident. Speak Easy was designed precisely for them — and the results have been remarkable.</p>
+          <a href="speak-easy.html" class="bc-read">Read &rarr;</a>
+        </div>
+      </article>
+
+      <article class="blog-card card reveal" data-category="Environment">
+        <a href="arc-walks.html" class="bc-img-link">
+          <div class="bc-img"><img src="img/arcwalks.jpg" alt="ARC Walks" style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+        </a>
+        <div class="bc-body">
+          <span class="tag">Environment</span>
+          <h3 class="bc-title"><a href="arc-walks.html">What 8 acres of reclaimed land taught us about patience and community</a></h3>
+          <p class="bc-excerpt">It started as a clean-up walk. It became a village-level waste management system. And then, 8 acres of degraded land came back to life.</p>
+          <a href="arc-walks.html" class="bc-read">Read &rarr;</a>
+        </div>
+      </article>
+
+      <article class="blog-card card reveal d1" data-category="Social Upliftment">
+        <a href="adhyashakti.html" class="bc-img-link">
+          <div class="bc-img"><img src="img/aadhyashaktihero.jpg" alt="Adhyashakti Mill" style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+        </a>
+        <div class="bc-body">
+          <span class="tag">Social Upliftment</span>
+          <h3 class="bc-title"><a href="adhyashakti.html">The Adhyashakti Flour Mill: A woman-led enterprise model for rural India</a></h3>
+          <p class="bc-excerpt">A flour mill in Gandhinagar tells the story of what's possible when women are given infrastructure, support, and trust.</p>
+          <a href="adhyashakti.html" class="bc-read">Read &rarr;</a>
+        </div>
+      </article>
+
+      <article class="blog-card card reveal d2" data-category="Field Notes">
+        <a href="saturday-spars.html" class="bc-img-link">
+          <div class="bc-img"><img src="img/homepage.jpg" alt="Saturday Spars" style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+        </a>
+        <div class="bc-body">
+          <span class="tag">Field Notes</span>
+          <h3 class="bc-title"><a href="saturday-spars.html">Why Saturday Spars might be our most important programme</a></h3>
+          <p class="bc-excerpt">Weekly. Consistent. Peer-driven. Saturday Spars doesn't make headlines — but it makes communicators. And that matters more.</p>
+          <a href="saturday-spars.html" class="bc-read">Read &rarr;</a>
+        </div>
+      </article>
+
+      <article class="blog-card card reveal" data-category="Debate">
+        <a href="think-off.html" class="bc-img-link">
+          <div class="bc-img"><img src="img/homepage.jpg" alt="Think Off" style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+        </a>
+        <div class="bc-body">
+          <span class="tag">Debate</span>
+          <h3 class="bc-title"><a href="think-off.html">Think Off: Debate as a fundraiser for the COVID second wave</a></h3>
+          <p class="bc-excerpt">The third edition of Think Off turned debate into direct action — raising funds for those severely affected by the pandemic.</p>
+          <a href="think-off.html" class="bc-read">Read &rarr;</a>
+        </div>
+      </article>
+
+      <article class="blog-card card reveal d1" data-category="Environment">
+        <a href="shilp-marathon.html" class="bc-img-link">
+          <div class="bc-img"><img src="img/homepage.jpg" alt="Shilp Marathon" style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+        </a>
+        <div class="bc-body">
+          <span class="tag">Environment</span>
+          <h3 class="bc-title"><a href="shilp-marathon.html">Shilp Marathon 2024: 12,000 bottles and 20,000 pledges</a></h3>
+          <p class="bc-excerpt">Official Recycling Partner at the Shilp Marathon — a sustainability initiative at scale, powered by 40 student volunteers.</p>
+          <a href="shilp-marathon.html" class="bc-read">Read &rarr;</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER → Google Sheet -->
+<section class="nl-section">
+  <div class="nl-inner">
+    <div class="reveal">
+      <span class="eyebrow">Stay Updated</span>
+      <h2 class="section-title">Stories &amp; updates<br>in your <em>inbox</em></h2>
+      <p class="section-body">Get ARC Foundation's field notes, impact reports, and opportunities delivered to you.</p>
+    </div>
+    <form class="nl-form reveal d2" id="nl-form">
+      <input class="nl-input" type="email" placeholder="your@email.com" required>
+      <button type="submit" class="btn btn-red">Subscribe</button>
+      <!-- Submissions go to ArcNewsletter via Apps Script. Replace PLACEHOLDER_NL_URL in shared.js -->
+    </form>
+  </div>
+</section>
+
+<footer id="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="img/logo.png" alt="ARC Foundation" class="footer-logo">
+      <p class="footer-tagline">Working at the intersection of youth, environment, and community to build a more responsible India.</p>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/company/aresponsiblecitizenfoundation" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+        <a href="https://www.facebook.com/aresponsiblecitizenfoundation" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Instagram">ig</a>
+      </div>
+    </div>
+    <div class="footer-col"><h5>Programs</h5><ul>
+      <li><a href="arc-leagues.html">ARC Leagues</a></li>
+      <li><a href="arc-walks.html">ARC Walks</a></li>
+      <li><a href="adhyashakti.html">Adhyashakti</a></li>
+      <li><a href="shilp-marathon.html">Shilp Marathon</a></li>
+    </ul></div>
+    <div class="footer-col"><h5>Organisation</h5><ul>
+      <li><a href="about.html">About ARC</a></li>
+      <li><a href="impact.html">Our Impact</a></li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul></div>
+    <div class="footer-col"><h5>Get Involved</h5><ul>
+      <li><a href="join.html">Volunteer</a></li>
+      <li><a href="join.html">Internships</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><button data-donate style="background:none;border:none;font-family:inherit;font-size:0.85rem;color:var(--red);cursor:pointer;padding:0;font-weight:400;text-align:left;">&#9829; Donate</button></li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">&copy; 2024 A Responsible Citizen Foundation. All rights reserved.</span>
+    <div class="footer-legal"><a href="#">Privacy</a><a href="#">Terms</a></div>
+  </div>
+</footer>
+
+<div class="donate-overlay" id="donate-overlay">
+  <div class="donate-modal">
+    <button class="modal-close" id="modal-close">&times;</button>
+    <span class="eyebrow">Support ARC Foundation</span>
+    <h2>Make a Difference</h2>
+    <p>Your donation funds debate programs, tree plantations, and livelihood initiatives across India.</p>
+    <div class="donate-presets">
+      <button class="donate-preset" data-amount="500">&#8377;500</button>
+      <button class="donate-preset active" data-amount="1000">&#8377;1,000</button>
+      <button class="donate-preset" data-amount="2500">&#8377;2,500</button>
+      <button class="donate-preset" data-amount="5000">&#8377;5,000</button>
+      <button class="donate-preset" data-amount="10000">&#8377;10,000</button>
+      <button class="donate-preset" data-amount="">Custom</button>
+    </div>
+    <div class="donate-field"><label>Amount (INR)</label><input type="number" id="donate-amount" value="1000" placeholder="Enter amount" min="1"></div>
+    <button class="btn btn-red donate-pay-btn" id="donate-pay-btn">Pay via Razorpay</button>
+    <div class="donate-divider">or pay directly via bank transfer</div>
+    <div class="donate-bank-details">
+      <strong>A Responsible Citizen Foundation</strong><br>
+      Account No: XXXXXXXXXXXXXXXXXX<br>
+      IFSC: XXXXXXXXXX<br>
+      Bank: [Bank Name], [Branch]<br>
+      Account Type: Current
+    </div>
+    <p class="donate-note">80G tax exemption applicable &middot; Share your UTR after transfer</p>
+  </div>
+</div>
+
+<script src="shared.js"></script>
+<script src="blog.js"></script>
+</body>
+</html>

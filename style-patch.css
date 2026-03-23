@@ -1,0 +1,199 @@
+/* style.css PATCH — append these rules to the bottom of your existing style.css */
+
+/* ── 1. Remove all grey buttons — force red or black only ── */
+.btn-soft, .btn-grey {
+  background: var(--grey-900, #111) !important;
+  color: #fff !important;
+  border-color: var(--grey-900, #111) !important;
+}
+.btn-soft:hover, .btn-grey:hover {
+  background: var(--red, #c0392b) !important;
+  border-color: var(--red, #c0392b) !important;
+}
+
+/* ── 2. Nav active + hover states ── */
+.nav-links li a {
+  color: var(--grey-700, #444);
+  transition: color 0.2s;
+}
+.nav-links li a:hover {
+  color: var(--red, #c0392b);
+}
+.nav-links li a.active {
+  color: var(--red, #c0392b);
+  font-weight: 700;
+}
+.btn-donate {
+  background: var(--red, #c0392b) !important;
+  color: #fff !important;
+  border: none;
+}
+.nav-get-involved {
+  color: var(--grey-900, #111);
+  border: 1.5px solid var(--grey-900, #111);
+  border-radius: 4px;
+  padding: 0.5rem 1.1rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s, border-color 0.2s;
+}
+.nav-get-involved:hover {
+  color: var(--red, #c0392b);
+  border-color: var(--red, #c0392b);
+}
+
+/* ── 3. Mobile menu fix ── */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border-bottom: 1px solid var(--border, #e5e5e5);
+    padding: 1rem 2rem 1.5rem;
+    z-index: 200;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  }
+  .nav-links.open {
+    display: flex;
+  }
+  .nav-links li a {
+    padding: 0.65rem 0;
+    display: block;
+    font-size: 1rem;
+    border-bottom: 1px solid var(--border, #f0f0f0);
+  }
+  .nav-links li:last-child a { border-bottom: none; }
+  .nav-actions { display: none !important; }
+  .nav-hamburger { display: flex !important; }
+  .mobile-actions { display: flex; flex-direction: column; gap: 0.75rem; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border, #e5e5e5); }
+  .mobile-actions .btn-donate, .mobile-actions .nav-get-involved { width: 100%; text-align: center; justify-content: center; padding: 0.75rem; }
+  #site-nav { position: sticky; top: 0; z-index: 300; }
+}
+
+/* ── 4. img-ph (placeholder) replacement with img/homepage.jpg ── */
+.img-ph {
+  background: #f0f0f0;
+  width: 100%;
+  height: 100%;
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.img-ph span { display: none; } /* hide placeholder text */
+.img-ph::after {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: url('img/homepage.jpg') center/cover no-repeat;
+  position: absolute;
+  inset: 0;
+}
+.img-ph { position: relative; }
+
+/* ── 5. Hero image size ── */
+.hero-image {
+  min-height: 520px;
+}
+@media (max-width: 900px) {
+  .hero-image { min-height: 300px; }
+}
+
+/* ── 6. Donate modal bank details ── */
+.donate-bank-details {
+  background: var(--grey-50, #f9f9f9);
+  border: 1px solid var(--border, #e5e5e5);
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+  font-size: 0.83rem;
+  color: var(--grey-700, #444);
+  line-height: 1.9;
+}
+.donate-bank-details strong { color: var(--grey-900, #111); font-weight: 700; }
+.donate-divider {
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--grey-500, #888);
+  margin: 0.75rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.donate-divider::before, .donate-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border, #e5e5e5);
+}
+
+/* ── 7. Programs page — logo fix ── */
+.nav-logo-placeholder {
+  display: none; /* hide the placeholder text logo */
+}
+
+/* ── 8. Filter buttons — red/black only ── */
+.filter-btn {
+  background: none;
+  border: 1.5px solid var(--border, #e5e5e5);
+  border-radius: 4px;
+  padding: 0.45rem 1rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--grey-700, #444);
+  transition: all 0.2s;
+}
+.filter-btn:hover { border-color: var(--grey-900, #111); color: var(--grey-900, #111); }
+.filter-btn.active { background: var(--red, #c0392b); border-color: var(--red, #c0392b); color: #fff; }
+
+/* ── 9. Media coverage carousel (replaces CTA section) ── */
+.media-carousel-section {
+  padding: 4rem 2rem;
+  background: var(--grey-50, #f9f9f9);
+  border-top: 1px solid var(--border, #e5e5e5);
+}
+.media-carousel-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+.media-carousel-inner .eyebrow { display: block; margin-bottom: 0.5rem; }
+.media-carousel-inner h2 { font-size: clamp(1.4rem, 3vw, 2rem); margin-bottom: 2.5rem; }
+.media-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+.media-logo-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+.media-logo-badge {
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--grey-700, #444);
+  border: 2px solid var(--border, #e5e5e5);
+  border-radius: 8px;
+  padding: 0.9rem 1.75rem;
+  transition: border-color 0.2s, color 0.2s;
+  min-width: 140px;
+  text-align: center;
+}
+.media-logo-badge:hover { border-color: var(--red, #c0392b); color: var(--red, #c0392b); }
+.media-logo-badge.ndtv { font-family: serif; font-style: italic; }
+.media-logo-badge.toi { font-family: serif; }
+.media-logo-badge.guj { font-size: 0.92rem; }
